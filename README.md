@@ -2,7 +2,7 @@
 
 [![Downloads](https://img.shields.io/github/downloads/BlindZoneApps/ctimer-apk/total.svg?color=blue&style=flat)](https://github.com/BlindZoneApps/ctimer-apk/releases/latest)
 [![Version](https://img.shields.io/github/v/release/BlindZoneApps/ctimer-apk?color=blue&label=version)](https://github.com/BlindZoneApps/ctimer-apk/releases)
-[![Platform](https://img.shields.io/badge/platform-Android%205.0%2B-brightgreen)](https://github.com/BlindZoneApps/ctimer-apk/releases)
+[![Platform](https://img.shields.io/badge/platform-Android%208.0%2B-brightgreen)](https://github.com/BlindZoneApps/ctimer-apk/releases)
 
 > A simple, stylish timer and stopwatch for Android — with a customizable home-screen widget.
 
@@ -16,6 +16,8 @@ CTimer is a clean, minimalist timer and stopwatch. No clutter, no fuss — just 
 ## Features
 
 * **Timer & stopwatch** — both modes, free to use
+* **Several at once** — run multiple timers or stopwatches at the same time
+* **Results history** — saved stopwatch results with the best and worst laps
 * **Customizable widget** — flexible home-screen widget you can style to taste
 * **Minimalist design** — stylish and distraction-free
 
@@ -31,7 +33,9 @@ CTimer is a clean, minimalist timer and stopwatch. No clutter, no fuss — just 
 <table>
   <tr>
     <td><img src="assets/screen1.png" alt="CTimer - timer and stopwatch"></td>
-    <td><img src="assets/screen2.png" alt="CTimer stopwatch interface"></td>
+    <td><img src="assets/screen2.png" alt="Stopwatch with laps"></td>
+    <td><img src="assets/screen3.png" alt="Multiple timers at once"></td>
+    <td><img src="assets/screen4.png" alt="Results history"></td>
   </tr>
 </table>
 
@@ -44,7 +48,7 @@ CTimer is a clean, minimalist timer and stopwatch. No clutter, no fuss — just 
 
 ## Compatibility
 
-* **Supported:** Android 5.0+ (API 21+)
+* **Supported:** Android 8.0+ (API 26+)
 * **Architectures:** all (universal APK)
 
 ## FAQ
